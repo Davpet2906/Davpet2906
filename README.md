@@ -1,43 +1,34 @@
-Davit Petrosyan
+# Davit Petrosyan
 
-Developer · Applied Mathematics · Technology Entrepreneur
+**Developer · Technology Entrepreneur**
 
-Building data-driven products, intelligent automation systems, and scalable digital infrastructure.
-
-Based in California | UC San Diego
-
-Current Projects
-
-Project	Description
-CreditBar	Financial technology platform focused on credit education and financial accessibility in Armenia.
-Armenian Company Atlas	Business intelligence, corporate data infrastructure, and analytics.
-Marketing Engine	AI-powered content creation and marketing automation infrastructure.
-Servex Group	Technology development and digital business solutions.
-
-Technical Expertise
-
-* Languages: Python, Java, C++, JavaScript, TypeScript, SQL
-* Development: React, React Native, Expo, HTML/CSS
-* Infrastructure: Cloudflare, Supabase, Oracle Cloud, GitHub Actions
-* Interests: Applied mathematics, fintech, data engineering, cybersecurity, AI automation
-
-Education
+Building at the intersection of mathematics,
+technology, and business.
 
 University of California, San Diego
 
-Mathematics and computational problem-solving.
+---
 
-Currently Exploring
+### Selected Projects
 
-* Financial technology and credit risk modeling
-* Large-scale data infrastructure
-* Autonomous AI workflows
-* Scalable software architecture
+| Project | Focus |
+|:---|:---|
+| [CreditBar](https://creditbar.am) | Financial technology |
+| Armenian Company Atlas | Data infrastructure & business intelligence |
+| Marketing Engine | Intelligent automation |
+| Servex Group | Technology & digital solutions |
 
-Connect
+### Areas of Focus
 
-GitHub · CreditBar
+- Financial technology and quantitative modeling
+- Software engineering and data infrastructure
+- Artificial intelligence and automation
+- Applied mathematics
 
-⸻
+### Technical Background
 
-Building technology that turns complex data into practical solutions.
+Python · Java · C++ · TypeScript · SQL
+
+---
+
+[GitHub](https://github.com/Davpet2906) · [CreditBar](https://creditbar.am)
